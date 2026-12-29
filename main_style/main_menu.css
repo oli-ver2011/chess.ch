@@ -57,3 +57,21 @@ body {
 
     width: 80%;
 }
+
+.box_historique{
+     margin-top: 50px;
+
+    height: 200px;
+    width: 83%;
+
+    margin-left: auto;
+
+    display: flex;
+    justify-content: center;
+}
+
+.historique{
+    border: white solid 1px;
+
+    width: 80%;
+}

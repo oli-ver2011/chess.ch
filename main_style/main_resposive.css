@@ -28,10 +28,19 @@
     }
 
     .box_probleme {
-         width: 100%;
+        width: 100%;
     }
 
     .probleme {
+        width: 90%;
+        margin-top: 15px;
+    }
+
+    .box_historique {
+        width: 100%;
+    }
+
+    .historique{
         width: 90%;
         margin-top: 15px;
     }
@@ -53,5 +62,11 @@
         height: 120px;
         position: relative;
         top: -180px
+    }
+
+    .historique {
+        height: 120px;
+        position: relative;
+        top: -270px
     }
 }
