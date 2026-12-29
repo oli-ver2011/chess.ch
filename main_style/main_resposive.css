@@ -4,6 +4,7 @@
     }
 
     .sid_bar{
+        top: auto;
         bottom: 0px;
         width: 100%;
         height: 70px;

@@ -14,9 +14,10 @@
 }
 
 .box_logo{
+    background-color: #232A34;
+    border-bottom: white 2px solid;
     position: fixed;
     padding-bottom: 20px;
-    border: white solid 1px;
     height: 80px;
     left: 0px;
     right: 0px;
