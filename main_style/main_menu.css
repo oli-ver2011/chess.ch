@@ -5,3 +5,19 @@ body {
     margin: 0px;
 }
 
+.box_info_utilisateur {
+
+    height: 200px;
+    width: 83%;
+
+    margin-left: auto;
+
+    display: flex;
+    justify-content: center;
+}
+
+.info_utilisateur{
+    border: white solid 1px;
+
+    width: 65%;
+}

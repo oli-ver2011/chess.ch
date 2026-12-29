@@ -1,4 +1,4 @@
-@media (max-width: 480px){
+@media (max-width: 817px){
     .sid_bar{
         bottom: 0px;
         width: 100%;
@@ -7,5 +7,13 @@
 
     .image_logo {
         height: 50px;
+    }
+
+    .box_info_utilisateur{
+        width: 100%;
+    }
+
+    .info_utilisateur {
+        width: 90%;
     }
 }
