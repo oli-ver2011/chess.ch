@@ -15,11 +15,14 @@
 
     .info_utilisateur {
         width: 90%;
+        margin-top: 15px;
     }
 }
 
 @media (max-width: 480px){
     .info_utilisateur {
         height: 120px;
+
+
     }
 }
