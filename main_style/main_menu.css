@@ -5,6 +5,13 @@ body {
     margin-top: 150px;
 }
 
+.box_contenue {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
 .box_info_utilisateur {
 
     height: 200px;
@@ -59,9 +66,10 @@ body {
 }
 
 .box_historique{
-     margin-top: 50px;
 
-    height: 200px;
+    margin-top: 50px;
+
+    height: 300px;
     width: 83%;
 
     margin-left: auto;
