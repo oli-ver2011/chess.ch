@@ -22,3 +22,21 @@ body {
 
     width: 80%;
 }
+
+.box_jouer{
+    margin-top: 50px;
+
+    height: 200px;
+    width: 83%;
+
+    margin-left: auto;
+
+    display: flex;
+    justify-content: center;
+}
+
+.jouer {
+    border: white solid 1px;
+
+    width: 80%;
+}

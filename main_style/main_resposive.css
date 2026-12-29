@@ -1,4 +1,9 @@
 @media (max-width: 1021px){
+
+    .body{
+        margin-bottom: 10000000px;
+    }
+
     .sid_bar{
         bottom: 0px;
         width: 100%;
@@ -17,12 +22,26 @@
         width: 90%;
         margin-top: 15px;
     }
+
+    .box_jouer {
+        width: 100%;
+    }
+
+    .jouer {
+        width: 90%;
+        margin-top: 15px;
+    }
 }
 
 @media (max-width: 480px){
     .info_utilisateur {
         height: 120px;
+    }
 
+    .jouer {
+        height: 120px;
+        position: relative;
+        top: -90px
 
     }
 }
