@@ -17,3 +17,9 @@
         width: 90%;
     }
 }
+
+@media (max-width: 480px){
+    .info_utilisateur {
+        height: 120px;
+    }
+}
