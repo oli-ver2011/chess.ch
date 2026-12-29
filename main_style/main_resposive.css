@@ -1,9 +1,4 @@
 @media (max-width: 1021px){
-
-    .body{
-        margin-bottom: 10000000px;
-    }
-
     .sid_bar{
         bottom: 0px;
         width: 100%;
@@ -31,6 +26,15 @@
         width: 90%;
         margin-top: 15px;
     }
+
+    .box_probleme {
+         width: 100%;
+    }
+
+    .probleme {
+        width: 90%;
+        margin-top: 15px;
+    }
 }
 
 @media (max-width: 480px){
@@ -43,5 +47,11 @@
         position: relative;
         top: -90px
 
+    }
+
+    .probleme {
+        height: 120px;
+        position: relative;
+        top: -180px
     }
 }

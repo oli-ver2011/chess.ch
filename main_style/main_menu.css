@@ -2,11 +2,10 @@ body {
     background-color: #232A34;
     font-family: 'Nunito';
     color: aliceblue;
-    margin: 0px;
+    margin-top: 150px;
 }
 
 .box_info_utilisateur {
-
 
     height: 200px;
     width: 83%;
@@ -36,6 +35,24 @@ body {
 }
 
 .jouer {
+    border: white solid 1px;
+
+    width: 80%;
+}
+
+.box_probleme {
+    margin-top: 50px;
+
+    height: 200px;
+    width: 83%;
+
+    margin-left: auto;
+
+    display: flex;
+    justify-content: center;
+}
+
+.probleme{
     border: white solid 1px;
 
     width: 80%;

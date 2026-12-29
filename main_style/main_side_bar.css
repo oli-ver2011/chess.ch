@@ -9,16 +9,3 @@
 
 
 
-/* logo */
-.image_logo {
-    height: 80px;
-    width: auto;
-    cursor: pointer;
-    border-radius: 20px;
-    margin-top: 10px;
-    margin-left: 10px;
-    z-index: 100;
-}
-.image_logo:hover {
-    background-color: #2c3541;
-}
