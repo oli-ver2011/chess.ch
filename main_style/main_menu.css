@@ -1,15 +1,21 @@
 body {
     background-color: #232A34;
+
     font-family: 'Nunito';
+
     color: aliceblue;
 }
 
 .box_contenue {
+
     margin-top: 150px;
+
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
+
+    margin-left: 248px;
 }
 
 .box_info_utilisateur {
@@ -17,7 +23,6 @@ body {
     height: 200px;
     width: 83%;
 
-    margin-left: auto;
 
     display: flex;
     justify-content: center;
@@ -27,6 +32,7 @@ body {
     display: flex;
     flex-direction: row;
     justify-content: flex-start;
+
     width: 80%;
 }
 
@@ -34,17 +40,16 @@ body {
     margin-top: 50px;
 
     height: 200px;
-    width: 83%;
+    width: 65%;
 
-    margin-left: auto;
 
     display: flex;
     justify-content: center;
 }
 
 .jouer {
-    border: white solid 1px;
     width: 80%;
+
 }
 
 .box_probleme {
@@ -53,14 +58,14 @@ body {
     height: 200px;
     width: 83%;
 
-    margin-left: auto;
 
     display: flex;
     justify-content: center;
-}
+}   
 
 .probleme{
     border: white solid 1px;
+
     width: 80%;
 }
 
@@ -71,7 +76,6 @@ body {
     height: 300px;
     width: 83%;
 
-    margin-left: auto;
 
     display: flex;
     justify-content: center;
@@ -79,28 +83,58 @@ body {
 
 .historique{
     border: white solid 1px;
+
     width: 80%;
 }
 
 .photo_de_profile {
     height: 199px;
+
     border-radius: 100%;
+
     cursor: pointer;
 }
 
 .box_user_name_elo{
     margin-left: 50px;
+
     z-index: 0;
 }
 
 .nom_utilisateur{
     font-size: 60px;
+
     position: relative;
     top: -30px;
 }
 
 .elo {
     font-size: 30px;
+
     position: relative;
     top: -80px;
 }
+
+.btn_jouer {
+    height: 150px;
+
+    border-radius: 15px;
+}
+
+.btn_jouer:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.btn_jouer:active {
+    transform: scale(1.12);
+
+}
+
+.box_jouer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+
+    position: relative;
+    }
