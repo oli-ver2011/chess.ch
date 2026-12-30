@@ -1,3 +1,9 @@
+@media (max-width: 1107px){
+    .nom_utilisateur{
+        font-size: 50px;
+    }
+}
+
 @media (max-width: 1021px){
     body {
         margin-top: 90px;
@@ -53,6 +59,22 @@
         width: 90%;
         margin-top: 15px;
     }
+
+    .photo_de_profile {
+        height: 150px;
+    }
+}
+
+@media (max-width: 679px){
+    .nom_utilisateur {
+        font-size: 30px;
+        top: 0px;
+    }
+
+    .elo {
+        font-size: 10px;
+        top: -10px;
+    }
 }
 
 @media (max-width: 480px){
@@ -73,9 +95,22 @@
         height: 220px;
     }
 
+    .photo_de_profile {
+        height: 120px;
+    }
+
     .box_contenue{
         height: 800px;
         justify-content: space-around;
         margin-bottom: 100px;
     }
+
+    .nom_utilisateur {
+        font-size: 20px;
+    }
+
+    .box_user_name_elo{
+        margin-left: auto;
+    }
 }
+

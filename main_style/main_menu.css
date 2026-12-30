@@ -24,7 +24,9 @@ body {
 }
 
 .info_utilisateur{
-    border: white solid 1px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
     width: 80%;
 }
 
@@ -78,4 +80,26 @@ body {
 .historique{
     border: white solid 1px;
     width: 80%;
+}
+
+.photo_de_profile {
+    height: 199px;
+    border-radius: 100%;
+}
+
+.box_user_name_elo{
+    margin-left: 50px;
+    z-index: 0;
+}
+
+.nom_utilisateur{
+    font-size: 60px;
+    position: relative;
+    top: -30px;
+}
+
+.elo {
+    font-size: 30px;
+    position: relative;
+    top: -80px;
 }
