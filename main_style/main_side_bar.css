@@ -14,8 +14,43 @@
     background-color: #232A34;
     
     border-left: 0px;
+
+    display: flex;
+    flex-direction: column;
     
 }
 
 
+.img_sid_bar_jouer {
+    height: 90px;
+}
 
+.box_sid_bar_jouer{
+    display: flex;
+}
+
+.box_sid_bar_jouer:hover {
+    cursor: pointer;
+    background-color: #2c3541;
+}
+
+.text_sid_bar_jouer{
+    font-size: 30px;
+}
+
+.img_sid_bar_probleme {
+    height: 90px;
+}
+
+.text_sid_bar_probleme {
+    font-size: 30px;
+}
+
+.box_sid_bar_probleme{
+    display: flex;
+}
+
+.box_sid_bar_probleme:hover {
+    cursor: pointer;
+    background-color: #2c3541;
+}

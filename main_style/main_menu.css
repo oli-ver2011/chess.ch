@@ -4,6 +4,8 @@ body {
     font-family: 'Nunito';
 
     color: aliceblue;
+
+    -webkit-tap-highlight-color:transparent;
 }
 
 .box_contenue {
