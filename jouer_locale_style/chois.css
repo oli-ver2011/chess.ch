@@ -1,0 +1,36 @@
+    body {
+        display: flex;
+        align-items: center;
+        justify-content: center ;
+        margin-right: 0px;
+        margin-bottom: 0px;
+    }
+
+    .box_chois {
+
+        z-index: 10000;
+        border: 1px solid white;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        margin-left: 255px;
+
+        min-height: 99vh;
+        width: 100%;
+
+    }
+
+    .chois_jouer_ou_ai {
+        border: 1px solid white;
+    }
+
+    .chois_couleur {
+        border: 1px solid white;
+    }
+
+    .commencer {
+        border: 1px solid white;
+    }
