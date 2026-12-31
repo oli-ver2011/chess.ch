@@ -16,12 +16,9 @@
     width: 255px;
     height: 80px; 
 
-    display: inline;
-
-    position: absolute;
-    left: 0px;
-    right: 0px;
+    position: fixed;
     top: 0px;
+    left: 0px;
 }
 
 .image_logo {
