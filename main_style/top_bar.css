@@ -22,13 +22,14 @@
 }
 
 .box_logo{
-    z-index: 100;
+    z-index: 40;
 
     background-color: #232A34;
+    border-right: white solid 1px ;
 
-    border-bottom: white 2px solid;
+    padding-bottom: 22px;
 
-    padding-bottom: 20px;
+    width: 255px;
 
     height: 80px;
 

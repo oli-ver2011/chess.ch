@@ -13,6 +13,12 @@
         margin-left: 0px;
     }
 
+    .box_logo{
+        border-right: 0px;
+        border-bottom: 2px solid white;
+        width: 100%;
+    }
+
     .sid_bar{
         top: auto;
         bottom: 0px;
@@ -97,11 +103,11 @@
     }
 
     .box_sid_bar_jouer{
-        height: 67px;
+        height: 68px;
         width: 70%;
 
         position: relative;
-        top: 38px;
+        top: 67px;
         right: -15px;
 
         display: flex;
@@ -131,7 +137,7 @@
         width: 70%;
 
         position: relative;
-        top: -30px;
+        top: px;
         left: -81px;
 
     }
@@ -142,6 +148,63 @@
 
     .box_sid_bar_probleme:active {
         background-color: #2c3541;
+    }
+
+    .box_sid_bar_analyser {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        height: 67px;
+        width: 70%;
+
+        position: relative;
+        top: -67px;
+        left: 110px;
+    }
+
+    .text_sid_bar_analyser {
+        display: none;
+    }
+
+    .box_sid_bar_analyser:hover {
+        background-color: #232A34;
+    }
+
+    .box_sid_bar_analyser:active {
+        background-color: #2c3541;
+    }
+
+    .box_sid_bar_reglage {
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        height: 67px;
+        width: 70%;
+
+        position: relative;
+        top: -530px;
+        left: 100px; 
+    }
+
+    .text_sid_bar_reglage {
+        display: none;
+    }
+
+    .box_sid_bar_reglage:hover {
+        background-color: transparent;
+    }
+
+    .box_sid_bar_reglage:active {
+        border: #2c3541;
+    }
+
+    .icons {
+        position: relative;
+
+        right: -45px;
     }
 }
 
