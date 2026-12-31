@@ -1,15 +1,3 @@
-body {
-    background-color: #232A34;
-
-    font-family: 'Nunito';
-
-    color: aliceblue;
-
-    -webkit-tap-highlight-color:transparent;
-
-    margin-top: 0px;
-}
-
 /* tout le contenue de la page pricipale */
 
 .box_contenue {
