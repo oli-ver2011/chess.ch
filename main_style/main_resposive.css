@@ -28,6 +28,9 @@
     .box_top_bar_reglage {
         visibility: visible;
     }
+    .box_top_bar_reglage:active {
+        background-color: #2c3541;
+    }
 
     /* logo top dar */
 
@@ -305,5 +308,59 @@
 
     .historique {
         height: 220px;
+    }
+}
+
+
+/* adaptation aux appareils mobiles */
+@media (max-width: 1021px){
+
+    /* top bar */
+    body {
+        margin-top: calc(90px + env(safe-area-inset-top));
+    }
+    .box_logo {
+        padding-top: env(safe-area-inset-top);
+        padding-left: env(safe-area-inset-left);
+    }
+    .image_logo {
+        height: clamp(40px, 13vw, 50px);
+    }
+    .box_top_bar_reglage {
+        position: fixed;
+        top: calc(12px + env(safe-area-inset-top));
+        right: calc(15px + env(safe-area-inset-right));
+        height: auto;
+        z-index: 100;
+    }
+    .img_top_bar_reglage {
+        height: clamp(36px, 12vw, 45px);
+    }
+
+    /* barre du bas */
+    .sid_bar {
+        width: 100%;
+        padding-bottom: env(safe-area-inset-bottom);
+    }
+    .icons {
+        display: flex;
+        width: 100%;
+        position: static;
+    }
+    .box_sid_bar_jouer,
+    .box_sid_bar_probleme,
+    .box_sid_bar_analyser {
+        flex: 1;
+        position: static;
+    }
+    .box_sid_bar_reglage {
+        display: none;
+    }
+
+    /* boutons jouer */
+    .btn_jouer {
+        max-width: 28vw;
+        height: auto;
+        max-height: 120px;
     }
 }
