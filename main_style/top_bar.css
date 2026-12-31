@@ -1,4 +1,23 @@
 /* logo */
+.box_logo{
+    z-index: 40;
+
+    background-color: #232A34;
+    border-right: white solid 1px ;
+    border-bottom: 0px;
+
+    padding-bottom: 22px;
+
+    width: 255px;
+
+    height: 80px; 
+
+    position: fixed;
+    left: 0px;
+    right: 0px;
+    top: 0px;
+}
+
 .image_logo {
     height: 80px;
     width: auto;
@@ -12,29 +31,21 @@
 
     z-index: 100;
 }
-
 .image_logo:hover {
     background-color: #2c3541;
 }
-
 .image_logo:active {
     background-color: #3c4a5b;
 }
 
-.box_logo{
-    z-index: 40;
+/* reglage pour le mobile */
 
-    background-color: #232A34;
-    border-right: white solid 1px ;
-
-    padding-bottom: 22px;
-
-    width: 255px;
-
+.box_top_bar_reglage {
     height: 80px;
+    visibility: hidden;
+    z-index: 60;
+}
 
-    position: fixed;
-    left: 0px;
-    right: 0px;
-    top: 0px;
+.img_top_bar_reglage {
+    height: 80px;
 }

@@ -6,11 +6,15 @@ body {
     color: aliceblue;
 
     -webkit-tap-highlight-color:transparent;
+
+    margin-top: 0px;
 }
+
+/* tout le contenue de la page pricipale */
 
 .box_contenue {
 
-    margin-top: 150px;
+    margin-top: 0px;
 
     display: flex;
     flex-direction: column;
@@ -19,6 +23,8 @@ body {
 
     margin-left: 248px;
 }
+
+/* premier info: jouer */
 
 .box_info_utilisateur {
 
@@ -38,6 +44,34 @@ body {
     width: 80%;
 }
 
+.photo_de_profile {
+    height: 199px;
+
+    border-radius: 100%;
+
+    cursor: pointer;
+}
+
+.box_user_name_elo{
+    margin-left: 50px;
+
+    z-index: 0;
+}
+.nom_utilisateur{
+    font-size: 60px;
+
+    position: relative;
+    top: -30px;
+}
+.elo {
+    font-size: 30px;
+
+    position: relative;
+    top: -80px;
+}
+
+/* tout les bouton jouer */
+
 .box_jouer{
     margin-top: 50px;
 
@@ -51,8 +85,31 @@ body {
 
 .jouer {
     width: 80%;
+}
+
+.box_jouer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+
+    position: relative;
+}
+
+.btn_jouer {
+    height: 150px;
+
+    border-radius: 15px;
+}
+.btn_jouer:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+.btn_jouer:active {
+    transform: scale(1.12);
 
 }
+
+/* partie probleme */
 
 .box_probleme {
     margin-top: 50px;
@@ -70,6 +127,8 @@ body {
 
     width: 80%;
 }
+
+/*partie des historique de jeux */
 
 .box_historique{
 
@@ -89,54 +148,3 @@ body {
     width: 80%;
 }
 
-.photo_de_profile {
-    height: 199px;
-
-    border-radius: 100%;
-
-    cursor: pointer;
-}
-
-.box_user_name_elo{
-    margin-left: 50px;
-
-    z-index: 0;
-}
-
-.nom_utilisateur{
-    font-size: 60px;
-
-    position: relative;
-    top: -30px;
-}
-
-.elo {
-    font-size: 30px;
-
-    position: relative;
-    top: -80px;
-}
-
-.btn_jouer {
-    height: 150px;
-
-    border-radius: 15px;
-}
-
-.btn_jouer:hover {
-    cursor: pointer;
-    transform: scale(1.1);
-}
-
-.btn_jouer:active {
-    transform: scale(1.12);
-
-}
-
-.box_jouer {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-around;
-
-    position: relative;
-    }
