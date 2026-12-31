@@ -1,3 +1,8 @@
+.top_bar {
+    display: flex;
+    justify-content: end;
+}
+
 /* logo */
 .box_logo{
     z-index: 40;
@@ -9,10 +14,11 @@
     padding-bottom: 22px;
 
     width: 255px;
-
     height: 80px; 
 
-    position: fixed;
+    display: inline;
+
+    position: absolute;
     left: 0px;
     right: 0px;
     top: 0px;
@@ -25,9 +31,7 @@
     cursor: pointer;
 
     border-radius: 20px;
-
     margin-top: 10px;
-    margin-left: 10px;
 
     z-index: 100;
 }
