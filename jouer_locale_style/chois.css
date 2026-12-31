@@ -26,6 +26,15 @@
 
     .chois_jouer_ou_ai {
         border: 1px solid white;
+        display: flex;
+    }
+
+    .img_btn_jouer_amis {
+        height: 150px;
+    }
+
+    .img_btn_jouer_ia {
+        height: 150px;
     }
 
     .chois_couleur {
