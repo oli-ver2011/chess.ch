@@ -1,0 +1,15 @@
+@media (max-width: 1021px){
+        .box_chois {
+            margin-left: 0px;
+            margin-top: 0px;
+            margin-bottom: 50px;
+
+            height: 70vh;
+
+            position:absolute;
+            top: 70px;
+            bottom: 0px;
+
+            box-sizing: border-box
+        }
+}

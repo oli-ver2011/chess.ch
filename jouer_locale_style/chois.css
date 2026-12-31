@@ -4,11 +4,12 @@
         justify-content: center ;
         margin-right: 0px;
         margin-bottom: 0px;
+        margin-left: 0px;
     }
 
-    .box_chois {
 
-        z-index: 10000;
+    
+    .box_chois {
         border: 1px solid white;
 
         display: flex;
@@ -18,7 +19,7 @@
 
         margin-left: 255px;
 
-        min-height: 99vh;
+        height: 99vh;
         width: 100%;
 
     }
