@@ -65,20 +65,30 @@
 
         <!-- Étape 2 : noms et couleurs (cachée au début) -->
         <div id="personnalisation" class="personnalisation">
+            <div class="chois_couleur">
+                <h1>Choisis ta couleur</h1>
+                <div>
+                    <label for="joueur_1">Blanc :</label>
+                    <input id="joueur_1" type="text" placeholder="Joueur 1">
+                </div>
 
-            <h1>Choisis ta couleur</h1>
-
-            <div>
-                <label for="joueur_1">Blanc :</label>
-                <input id="joueur_1" type="text" placeholder="Joueur 1">
+                <div class="box_switche">
+                    <button class="btn_switche" type="button" id="bouton_changer"> <img class="btn_switche_img" src="images/local/switche.webp" alt="switche"> </button>
+                </div>
+                
+                <div>
+                    <label class="label_noir" for="joueur_2">Noir :</label>
+                    <input id="joueur_2" type="text" placeholder="Joueur 2">
+                </div>
             </div>
 
-            <button type="button" id="bouton_changer"> <img class="btn_switche" src="images/local/switche.webp" alt="switche"> </button>
-
-            <div>
-                <label for="joueur_2">Noir :</label>
-                <input id="joueur_2" type="text" placeholder="Joueur 2">
+            <!-- Suite: clocke -->
+            <div class="menu_deroulant">
             </div>
+
+            
+
+
         </div>
     </main>
 </body>

@@ -9,29 +9,63 @@
     align-items: center;
 }
 
-.choix_adversaire,
 .personnalisation {
+    display: none;            /* le JavaScript met "flex" après le choix */
+    flex-direction: row;
+    flex-wrap: wrap;           
+    justify-content: center;  
+    align-items: center;     
+    gap: 20px;                
+    min-height: 99vh;
+}
+
+
+.choix_adversaire,
+.chois_couleur {
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: flex-start;
     gap: 20px;
 }
 
 /* Cachée au début : le JavaScript l'affiche après le choix */
-.personnalisation {
-    display: none;
+.chois_couleur {
     border: 1px solid white;
     border-radius: 20px;
     padding: 10px 50px 40px;
 }
+.btn_switche,
+.bouton_image { 
+    transition: transform 0.2s; 
+}
 
-.bouton_image       { transition: transform 0.2s; }
-.bouton_image:hover { transform: scale(1.05); }
+.btn_switche:hover,
+.bouton_image:hover {
+     transform: scale(1.05); 
+}
+
+.btn_switche:active {
+    transform: scale(1.1);
+}
 
 .bouton_image img {
     display: block;
     width: min(70vw, 450px);
     border-radius: 17px;
+}
+
+.box_switche{
+    align-self: center;
+}
+
+.label_noir {
+    padding-right: 3px;
+}
+
+#joueur_1,
+#joueur_2 {
+    border-radius: 6px;
+    padding: 5px;
 }
 
 #bouton_changer {
@@ -43,6 +77,6 @@
     align-items: center;
 }
 
-.btn_switche {
+.btn_switche_img {
     height: 20px;
 }

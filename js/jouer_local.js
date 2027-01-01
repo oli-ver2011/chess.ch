@@ -5,7 +5,8 @@ const bouton_ami = document.getElementById("bouton_ami");
 const bouton_ia = document.getElementById("bouton_ia");
 const bouton_changer = document.getElementById("bouton_changer");
 const choix_adversaire = document.getElementById("choix_adversaire");
-const personnalisation = document.getElementById("personnalisation");
+const chois_couleur = document.getElementById("chois_couleur");
+const personnalisation = document.getElementById("personnalisation")
 const joueur_1 = document.getElementById("joueur_1"); // champ des blancs
 const joueur_2 = document.getElementById("joueur_2"); // champ des noirs
 
