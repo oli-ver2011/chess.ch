@@ -12,28 +12,21 @@ body {
     left: 256px;
     right: 0;
 
-    /* les deux etapes sont dans la meme case, au centre */
-    display: grid;
-    grid-template-columns: 100%;
-    place-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 
-    overflow-y: auto;
+
 }
 
 .chois_jouer_ou_ai,
 .chois_couleur {
-    grid-area: 1 / 1;
-
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 20px;
-    padding: 20px 0;
 }
 
-.chois_couleur {
-    visibility: hidden;
-}
 
 /* boutons avec image */
 .btn_image {
@@ -59,3 +52,44 @@ body {
     height: auto;
     border-radius: 17px;
 }
+
+
+.personalisation {
+    display: none;
+}
+
+
+.contour_chois_couleur {
+    border: 1px solid white;
+    padding: 0px 50px 40px ;
+    border-radius: 20px;
+}
+
+.text_chois_couleur {
+    text-align: center;
+    font-size: 40px;
+}
+
+.bouton_changer {
+    text-align: center;
+}
+
+.joueur {
+    display: flex;
+    justify-content: center;
+}
+
+#box_joueur1 {
+    position: relative;
+    top: -25px;
+}
+
+#box_joueur2 {
+    position: relative;
+    bottom: -25px;
+}
+
+.joueur_2 {
+    padding-right: 15px;
+}
+

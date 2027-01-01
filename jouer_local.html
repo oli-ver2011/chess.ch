@@ -30,23 +30,43 @@
         <!-- etape 1 : ami ou IA -->
         <div class="chois_jouer_ou_ai">
             <button class="btn_image" id="bouton_ami">
-                <img id="bouton_ami" class="img_btn" src="image_local/bouton_jouer.webp" alt="Jouer avec un ami">
+                <img class="img_btn" src="image_local/bouton_jouer.webp" alt="Jouer avec un ami">
             </button>
 
-            <button class="btn_image" id="bouton_ai">
+            <button class="btn_image">
                 <img id="bouton_ai" class="img_btn" src="image_local/bouton_ai.webp" alt="Jouer contre une IA">
             </button>
         </div>
 
-        <!-- etape 2 : la couleur -->
-        <div class="chois_couleur">
-            <button class="btn_image" id="bouton_blanc">
-                <img id="bouton_blanch" class="img_btn" src="image_local/bouton_blanch.webp" alt="Jouer les blanches">
-            </button>
+        <!-- personalisation -->
+        <div id="personalisation" class="personalisation">
+            <div class="box_chois_couleur">
+                <div class="contour_chois_couleur">
 
-            <button class="btn_image" id="bouton_noir">
-                <img id="bouton_noir" class="img_btn" src="image_local/bouton_noir.webp" alt="Jouer les noires">
-            </button>
+                    <div class="text_chois_couleur">
+                        <p>Choisi ta couleur</p>
+                    </div>
+
+                    <div class="nom_joueur">
+
+                        <div id="box_joueur1" class="joueur">
+                            <label for="joueur_1">Blanc:</label>
+                            <input class="joueur_1" id="joueur_1" type="text" placeholder="joueur 1"><br>
+                        </div>
+
+                        <div class="bouton_changer">
+                            <button id="changer_de_couleur">changer</button><br>
+                        </div>
+
+                        <div id="box_joueur2" class="joueur">
+                            <label for="joueur_2">     Noir:</label>
+                            <input class="joueur_2" id="joueur_2" type="text" placeholder="joueur 2">
+                        </div>
+
+                    </div>
+                   
+                </div>
+            </div>
         </div>
     </div>
 
