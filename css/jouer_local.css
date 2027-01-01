@@ -37,5 +37,12 @@
 #bouton_changer {
     border: 1px solid white;
     border-radius: 8px;
-    padding: 5px 20px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn_switche {
+    height: 20px;
 }
