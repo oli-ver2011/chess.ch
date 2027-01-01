@@ -1,119 +1,81 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Informations sur la page (non affichées à l'écran) -->
+    <meta charset="UTF-8"> <!-- permet d'écrire les accents -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> <!-- adapte au téléphone -->
+    <title>chess.ch - local</title>
+    <link rel="icon" href="images/logos/icon_chess.ch.webp" type="image/webp"> <!-- image de l'onglet -->
 
-    <link rel="stylesheet" href="main_style/top_bar.css">
-    <link rel="stylesheet" href="main_style/main_side_bar.css">
-    <link rel="stylesheet" href="main_style/main_menu.css">
-    <link rel="stylesheet" href="main_style/main_resposive.css">
-    <link rel="stylesheet" href="jouer_locale_style/chois.css">
-    <link rel="stylesheet" href="jouer_locale_style/resposive_chois.css">
+    <!-- Police d'écriture Nunito (Google Fonts) -->
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@200..1000&display=swap" rel="stylesheet">
 
-    <script src="local_js/local.js" defer></script>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
-
-    <link rel="icon" href="image_logos/icon_chess.ch.webp" type="image/webp">
-
-    <script src="jouer_locale_js/chois.js" defer></script>
-
-    <title>chess.ch - locale</title>
+    <!-- Styles : responsive.css reste en dernier pour avoir la priorité -->
+    <link rel="stylesheet" href="css/commun.css">
+    <link rel="stylesheet" href="css/jouer_local.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <!-- defer : le script démarre quand la page est chargée -->
+    <script src="js/jouer_local.js" defer></script>
 </head>
 <body>
 
-    <div class="box_chois">
+    <!-- Barre du haut : logo (retour à l'accueil) et réglages (sur mobile) -->
+    <header>
+        <a class="boite_logo" href="index.html">
+            <img class="logo" src="images/logos/logo_chess.ch.webp" alt="chess.ch, retour à l'accueil">
+        </a>
+        <button type="button" class="reglage_mobile">
+            <img src="images/accueil/menu_reglage.webp" alt="Réglages">
+        </button>
+    </header>
 
-        <!-- etape 1 : ami ou IA -->
-        <div class="chois_jouer_ou_ai">
-            <button class="btn_image" id="bouton_ami">
-                <img class="img_btn" src="image_local/bouton_jouer.webp" alt="Jouer avec un ami">
+    <!-- Menu : à gauche sur ordinateur, en bas sur téléphone -->
+    <nav class="barre_laterale">
+        <div class="menu_principal">
+        <button type="button" class="bouton_menu">
+            <img src="images/accueil/menu_jouer.webp" alt="Jouer">
+            <span>Jouer</span>
+        </button>
+        <button type="button" class="bouton_menu">
+            <img src="images/accueil/menu_probleme.webp" alt="Problème">
+            <span>Problème</span>
+        </button>
+        <button type="button" class="bouton_menu">
+            <img src="images/accueil/menu_analyser.webp" alt="Analyser">
+            <span>Analyser</span>
+        </button>
+        </div>
+        <button type="button" class="bouton_menu menu_reglage">
+            <img src="images/accueil/menu_reglage.webp" alt="Réglages">
+            <span>Réglages</span>
+        </button>
+    </nav>
+
+    <main class="boite_choix">
+
+        <!-- Étape 1 : jouer contre un ami ou contre l'IA -->
+        <div id="choix_adversaire" class="choix_adversaire">
+            <button type="button" class="bouton_image" id="bouton_ami">
+                <img src="images/local/bouton_jouer.webp" alt="Jouer avec un ami">
             </button>
-
-            <button class="btn_image">
-                <img id="bouton_ai" class="img_btn" src="image_local/bouton_ai.webp" alt="Jouer contre une IA">
+            <button type="button" class="bouton_image" id="bouton_ia">
+                <img src="images/local/bouton_ai.webp" alt="Jouer contre une IA">
             </button>
         </div>
 
-        <!-- personalisation -->
-        <div id="personalisation" class="personalisation">
-            <div class="box_chois_couleur">
-                <div class="contour_chois_couleur">
-
-                    <div class="text_chois_couleur">
-                        <p>Choisi ta couleur</p>
-                    </div>
-
-                    <div class="nom_joueur">
-
-                        <div id="box_joueur1" class="joueur">
-                            <label for="joueur_1">Blanc:</label>
-                            <input class="joueur_1" id="joueur_1" type="text" placeholder="joueur 1"><br>
-                        </div>
-
-                        <div class="bouton_changer">
-                            <button id="changer_de_couleur">changer</button><br>
-                        </div>
-
-                        <div id="box_joueur2" class="joueur">
-                            <label for="joueur_2">     Noir:</label>
-                            <input class="joueur_2" id="joueur_2" type="text" placeholder="joueur 2">
-                        </div>
-
-                    </div>
-                   
-                </div>
+        <!-- Étape 2 : noms et couleurs (cachée au début) -->
+        <div id="personnalisation" class="personnalisation">
+            <h1>Choisis ta couleur</h1>
+            <div>
+                <label for="joueur_1">Blanc :</label>
+                <input id="joueur_1" type="text" placeholder="Joueur 1">
+            </div>
+            <button type="button" id="bouton_changer">Changer</button>
+            <div>
+                <label for="joueur_2">Noir :</label>
+                <input id="joueur_2" type="text" placeholder="Joueur 2">
             </div>
         </div>
-    </div>
-
-
-        <!-- logo -->
-    <div class="top_bar">
-        <div class="box_logo">
-            <a href="index.html">
-                <img class="image_logo" id="logo" src="image_logos/logo_chess.ch.webp">
-            </a>
-        </div>
-
-        <div>
-            <a class="box_top_bar_reglage">
-                <img class="img_top_bar_reglage" src="image_main/sid_bar_personalisation.webp">
-            </a>
-        </div>
-    </div>
-
-
-        <!-- la side bare -->
-    <div class="sid_bar">
-        <div class="icons">
-            <a class="box_sid_bar_jouer">
-                <img class="img_sid_bar_jouer" src="image_main/sid_bar_play.webp">
-                <p class="text_sid_bar_jouer">Jouer</p>
-            </a>
-
-            <a class="box_sid_bar_probleme">
-                <img class="img_sid_bar_probleme" src="image_main/sid_bar_probleme.webp">
-                <p class="text_sid_bar_probleme">Problème</p>
-            </a>
-
-            <a class="box_sid_bar_analyser">
-                <img class="img_sid_bar_analyser" src="image_main/sid_bar_analyser.webp">
-                <p class="text_sid_bar_analyser">Analyser</p>
-            </a>
-        </div>
-
-        <div>
-            <a class="box_sid_bar_reglage">
-                <img class="img_sid_bar_reglage" src="image_main/sid_bar_personalisation.webp">
-                <p class="text_sid_bar_reglage">Réglage</p>
-            </a>
-        </div>   
-
-
-    </div>
+    </main>
 </body>
 </html>

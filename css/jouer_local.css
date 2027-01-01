@@ -1,0 +1,41 @@
+/* ===== Page « jouer en local » ===== */
+
+/* Occupe tout l'espace à droite du menu */
+.boite_choix {
+    min-height: 100vh;
+    margin-left: 257px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.choix_adversaire,
+.personnalisation {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Cachée au début : le JavaScript l'affiche après le choix */
+.personnalisation {
+    display: none;
+    border: 1px solid white;
+    border-radius: 20px;
+    padding: 10px 50px 40px;
+}
+
+.bouton_image       { transition: transform 0.2s; }
+.bouton_image:hover { transform: scale(1.05); }
+
+.bouton_image img {
+    display: block;
+    width: min(70vw, 450px);
+    border-radius: 17px;
+}
+
+#bouton_changer {
+    border: 1px solid white;
+    border-radius: 8px;
+    padding: 5px 20px;
+}

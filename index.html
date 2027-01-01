@@ -1,124 +1,82 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <link rel="icon" href="image_logos/icon_chess.ch.webp" type="image/webp">
-
-    <link rel="stylesheet" href="main_style/top_bar.css">
-    <link rel="stylesheet" href="main_style/main_side_bar.css">
-    <link rel="stylesheet" href="main_style/main_menu.css">
-    <link rel="stylesheet" href="main_style/main_resposive.css">
-
-    <script src="main_js/main_menu.js" defer></script>
-
+    <!-- Informations sur la page (non affichées à l'écran) -->
+    <meta charset="UTF-8"> <!-- permet d'écrire les accents -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> <!-- adapte au téléphone -->
     <title>chess.ch</title>
-</head>
+    <link rel="icon" href="images/logos/icon_chess.ch.webp" type="image/webp"> <!-- image de l'onglet -->
 
+    <!-- Police d'écriture Nunito (Google Fonts) -->
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@200..1000&display=swap" rel="stylesheet">
+
+    <!-- Styles : responsive.css reste en dernier pour avoir la priorité -->
+    <link rel="stylesheet" href="css/commun.css">
+    <link rel="stylesheet" href="css/accueil.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
 <body>
 
-                    <!-- logo -->
-    <div class="top_bar">
-        <div class="box_logo">
-            <a href="index.html">
-                <img class="image_logo" id="logo" src="image_logos/logo_chess.ch.webp">
-            </a>
+    <!-- Barre du haut : logo (retour à l'accueil) et réglages (sur mobile) -->
+    <header>
+        <a class="boite_logo" href="index.html">
+            <img class="logo" src="images/logos/logo_chess.ch.webp" alt="chess.ch, retour à l'accueil">
+        </a>
+        <button type="button" class="reglage_mobile">
+            <img src="images/accueil/menu_reglage.webp" alt="Réglages">
+        </button>
+    </header>
+
+    <!-- Menu : à gauche sur ordinateur, en bas sur téléphone -->
+    <nav class="barre_laterale">
+        <div class="menu_principal">
+        <button type="button" class="bouton_menu">
+            <img src="images/accueil/menu_jouer.webp" alt="Jouer">
+            <span>Jouer</span>
+        </button>
+        <button type="button" class="bouton_menu">
+            <img src="images/accueil/menu_probleme.webp" alt="Problème">
+            <span>Problème</span>
+        </button>
+        <button type="button" class="bouton_menu">
+            <img src="images/accueil/menu_analyser.webp" alt="Analyser">
+            <span>Analyser</span>
+        </button>
         </div>
+        <button type="button" class="bouton_menu menu_reglage">
+            <img src="images/accueil/menu_reglage.webp" alt="Réglages">
+            <span>Réglages</span>
+        </button>
+    </nav>
 
-        <div>
-            <a class="box_top_bar_reglage">
-                <img class="img_top_bar_reglage" src="image_main/sid_bar_personalisation.webp">
-            </a>
-        </div>
-    </div>
+    <!-- Contenu principal de l'accueil -->
+    <main class="contenu">
 
-
-                  <!-- la side bare -->
-    <div class="sid_bar">
-        <div class="icons">
-            <a class="box_sid_bar_jouer">
-                <img class="img_sid_bar_jouer" src="image_main/sid_bar_play.webp">
-                <p class="text_sid_bar_jouer">Jouer</p>
-            </a>
-
-            <a class="box_sid_bar_probleme">
-                <img class="img_sid_bar_probleme" src="image_main/sid_bar_probleme.webp">
-                <p class="text_sid_bar_probleme">Porblème</p>
-            </a>
-
-            <a class="box_sid_bar_analyser">
-                <img class="img_sid_bar_analyser" src="image_main/sid_bar_analyser.webp">
-                <p class="text_sid_bar_analyser">Analyser</p>
-            </a>
-        </div>
-
-        <di>
-            <a class="box_sid_bar_reglage">
-                <img class="img_sid_bar_reglage" src="image_main/sid_bar_personalisation.webp">
-                <p class="text_sid_bar_reglage">Réglage</p>
-            </a>
-        </di>
-
-    </div>
-
-
-                    <!-- contenue prinsipale -->
-
-    <div class="box_contenue">
-
-        <div class="box_info_utilisateur">
-            <div class="info_utilisateur">
-                
-                <div class="box_photo_de_profile">
-                    <img class="photo_de_profile" src="image_main/avatare.webp">
-                </div>
-
-                <div class="box_user_name_elo">
-                    <h1 class="nom_utilisateur">nom d'utilisateur</h1>
-                    <p class="elo">elo: 1000</p>
-                </div>
+        <!-- 1. Le joueur : photo, nom et classement Elo -->
+        <section class="bloc profil">
+            <img class="photo_de_profil" src="images/accueil/avatar.webp" alt="Photo de profil">
+            <div>
+                <h1 class="nom_utilisateur">Nom d'utilisateur</h1>
+                <p class="elo">Elo : 1000</p>
             </div>
-        </div>
+        </section>
 
-        <div class="box_jouer">
-            <div class="jouer_avec_un_ami">
-                <a>
-                    <img class="btn_jouer" src="image_main/jouer_avec_un_ami.webp">
-                </a>
-            </div>
+        <!-- 2. Les trois façons de jouer (seul « local » a une page pour le moment) -->
+        <section class="bloc choix_jeu">
+            <button type="button" class="bouton_jeu">
+                <img src="images/accueil/jouer_avec_un_ami.webp" alt="Jouer avec un ami">
+            </button>
+            <button type="button" class="bouton_jeu">
+                <img src="images/accueil/jouer_en_ligne.webp" alt="Jouer en ligne">
+            </button>
+            <a class="bouton_jeu" href="jouer_local.html">
+                <img src="images/accueil/jouer_local.webp" alt="Jouer en local">
+            </a>
+        </section>
 
-            <div class="jouer_en_ligne">
-                <a>
-                    <img class="btn_jouer" src="image_main/jouer_en_ligne.webp">
-                </a>
-            </div>
-
-            <div class="jouer_local">
-                <a href="jouer_local.html">
-                    <img class="btn_jouer" src="image_main/jouer_local.webp">
-                </a>
-            </div>
-        </div>
-
-        <div class="box_probleme">
-            <div class="probleme">
-                probleme
-            </div>
-        </div>
-
-        <div class="box_historique">
-            <div class="historique">
-                historique
-            </div>
-        </div>
-
-    </div>
-
+        <!-- 3. Zones à remplir plus tard -->
+        <section class="bloc cadre">Problème</section>
+        <section class="bloc cadre historique">Historique des parties</section>
+    </main>
 </body>
 </html>

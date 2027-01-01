@@ -1,0 +1,52 @@
+/* ===== Page d'accueil ===== */
+
+.contenu {
+    margin-left: 257px;    /* laisse la place au menu */
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;   /* centre les blocs */
+    gap: 50px;             /* espace entre les blocs */
+}
+
+.bloc { width: 66%; }
+
+/* ----- Profil ----- */
+.profil {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.photo_de_profil {
+    height: 200px;
+    border-radius: 50%;    /* image ronde */
+}
+
+.nom_utilisateur { font-size: 60px; margin: 0; }
+.elo             { font-size: 30px; margin: 0; }
+
+/* ----- Boutons de jeu ----- */
+.choix_jeu {
+    display: flex;
+    flex-wrap: wrap;       /* passe à la ligne si la place manque */
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.bouton_jeu img {
+    display: block;
+    height: 150px;
+    border-radius: 15px;
+    transition: transform 0.2s; /* animation douce */
+}
+
+.bouton_jeu:hover img { transform: scale(1.1); }
+
+/* ----- Problème et historique ----- */
+.cadre {
+    border: 1px solid white;
+    min-height: 200px;
+}
+
+.historique { min-height: 300px; }

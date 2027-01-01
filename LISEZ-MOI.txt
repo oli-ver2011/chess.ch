@@ -1,0 +1,5 @@
+index.html        : l'accueil
+jouer_local.html  : choix ami ou IA, puis des couleurs
+css/              : les styles (commun, accueil, jouer_local, responsive)
+js/               : le JavaScript
+images/           : les images (logos, accueil, local)

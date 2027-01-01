@@ -1,0 +1,71 @@
+/* ===== Style commun à toutes les pages ===== */
+
+body {
+    margin: 0;
+    background-color: #232A34;   /* bleu-gris foncé */
+    color: aliceblue;
+    font-family: 'Nunito', sans-serif;
+    -webkit-tap-highlight-color: transparent; /* pas de flash au toucher */
+}
+
+/* On enlève le style par défaut des boutons */
+button {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+/* ----- Logo en haut à gauche ----- */
+.boite_logo {
+    position: fixed;       /* reste en place quand on descend */
+    top: 0;
+    left: 0;
+    width: 255px;
+    height: 102px;
+    border-right: 2px solid white;
+    background-color: #232A34;
+    z-index: 40;           /* passe au-dessus du contenu */
+}
+
+.logo {
+    height: 80px;
+    margin: 10px 0 0 10px;
+    border-radius: 20px;
+}
+
+.logo:hover  { background-color: #2c3541; }
+.logo:active { background-color: #3c4a5b; }
+
+/* Le bouton réglages du haut sert seulement sur mobile */
+.reglage_mobile { display: none; }
+
+/* ----- Menu à gauche ----- */
+.barre_laterale {
+    position: fixed;
+    top: 101px;
+    bottom: 0;
+    left: 0;
+    width: 255px;
+    border-right: 2px solid white;
+    background-color: #232A34;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* « Réglages » tout en bas */
+    z-index: 99;
+}
+
+/* Un seul style pour les quatre boutons du menu */
+.bouton_menu {
+    display: flex;
+    align-items: center;
+    gap: 10px;             /* espace entre l'image et le texte */
+    width: 100%;
+    font-size: 30px;
+}
+
+.bouton_menu img     { height: 90px; }
+.bouton_menu:hover   { background-color: #2c3541; }
+.bouton_menu:active  { background-color: #3c4a5b; }

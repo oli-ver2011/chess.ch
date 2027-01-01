@@ -1,0 +1,68 @@
+/* ===== Adaptation aux petits écrans ===== */
+
+/* Tablettes et téléphones */
+@media (max-width: 1021px) {
+    /* Place pour la barre du haut et celle du bas */
+    body {
+        padding-top: calc(62px + env(safe-area-inset-top));
+        padding-bottom: calc(71px + env(safe-area-inset-bottom));
+    }
+
+    /* Barre du haut : env(...) évite l'encoche du téléphone */
+    .boite_logo {
+        width: 100%;
+        height: 60px;
+        padding-top: env(safe-area-inset-top);
+        border-right: none;
+        border-bottom: 2px solid white;
+    }
+
+    .logo { height: 45px; margin-top: 7px; }
+
+    .reglage_mobile {
+        display: block;
+        position: fixed;
+        top: calc(8px + env(safe-area-inset-top));
+        right: 15px;
+        z-index: 100;
+    }
+
+    .reglage_mobile img { height: 45px; }
+
+    /* Le menu passe en bas, sur une ligne */
+    .barre_laterale {
+        top: auto;
+        width: 100%;
+        height: 70px;
+        padding-bottom: env(safe-area-inset-bottom);
+        border-right: none;
+        border-top: 1px solid white;
+    }
+
+    .menu_principal      { display: flex; }
+    .bouton_menu         { flex: 1; justify-content: center; }
+    .bouton_menu img     { height: 68px; }
+    .bouton_menu span    { display: none; } /* images seules */
+    .menu_reglage        { display: none; } /* déjà en haut */
+
+    /* Le contenu prend toute la largeur */
+    .contenu,
+    .boite_choix { margin-left: 0; }
+
+    .boite_choix      { min-height: calc(100vh - 140px); }
+    .bloc             { width: 90%; }
+    .photo_de_profil  { height: 150px; }
+    .nom_utilisateur  { font-size: 45px; }
+    .bouton_jeu img   { height: auto; width: 26vw; max-width: 160px; }
+    .bouton_image img { width: min(85vw, 420px); }
+}
+
+/* Petits téléphones */
+@media (max-width: 480px) {
+    .profil           { gap: 20px; }
+    .photo_de_profil  { height: 110px; }
+    .nom_utilisateur  { font-size: 24px; }
+    .elo              { font-size: 16px; }
+    .choix_jeu        { gap: 10px; }
+    .personnalisation { padding: 10px 15px 30px; }
+}
