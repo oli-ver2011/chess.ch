@@ -28,16 +28,6 @@
 }
 
 
-@media (max-width: 618px){
-    .img_btn_jouer_amis {
-        height: 70px;
-    }
-
-    .img_btn_jouer_ia {
-        height: 70px;
-    } 
-}
-
 
 @media (max-width: 440px){
     .chois_jouer_ou_ai{

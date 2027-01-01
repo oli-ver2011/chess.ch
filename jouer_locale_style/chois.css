@@ -28,7 +28,9 @@
         border: 1px solid white;
         display: flex;
     }
-
+    .box_btn_jouer_amis {
+        border: 1px solid white;
+    }
     .img_btn_jouer_amis {
         height: 150px;
     }
