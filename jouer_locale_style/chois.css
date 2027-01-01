@@ -1,48 +1,61 @@
-    body {
-        display: flex;
-        align-items: center;
-        justify-content: center ;
-        margin-right: 0px;
-        margin-bottom: 0px;
-        margin-left: 0px;
-    }
+body {
+    margin: 0;
+}
 
+.box_chois {
+    box-sizing: border-box;
 
-    
-    .box_chois {
-        border: 1px solid white;
+    /* tout l'espace a droite de la side bar */
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 256px;
+    right: 0;
 
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
+    /* les deux etapes sont dans la meme case, au centre */
+    display: grid;
+    grid-template-columns: 100%;
+    place-items: center;
 
-        margin-left: 255px;
+    overflow-y: auto;
+}
 
-        height: 99vh;
-        width: 100%;
+.chois_jouer_ou_ai,
+.chois_couleur {
+    grid-area: 1 / 1;
 
-    }
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+}
 
-    .chois_jouer_ou_ai {
-        border: 1px solid white;
-        display: flex;
-    }
-    .box_btn_jouer_amis {
-        border: 1px solid white;
-    }
-    .img_btn_jouer_amis {
-        height: 150px;
-    }
+.chois_couleur {
+    visibility: hidden;
+}
 
-    .img_btn_jouer_ia {
-        height: 150px;
-    }
+/* boutons avec image */
+.btn_image {
+    background: none;
+    border: 3px solid transparent;
+    border-radius: 20px;
+    padding: 0;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
 
-    .chois_couleur {
-        border: 1px solid white;
-    }
+.btn_image:hover {
+    transform: scale(1.05);
+}
 
-    .commencer {
-        border: 1px solid white;
-    }
+.btn_image:active {
+    transform: scale(1.1);
+}
+
+.img_btn {
+    display: block;
+    width: min(70vw, 450px);
+    height: auto;
+    border-radius: 17px;
+}

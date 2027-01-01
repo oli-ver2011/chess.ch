@@ -1,36 +1,14 @@
-
-@media(max-width: 1235px){
-    .img_btn_jouer_amis {
-        height: 100px;
-    }
-
-    .img_btn_jouer_ia {
-        height: 100px;
-    }
-}
-    
-
-
 @media (max-width: 1021px){
-        .box_chois {
-            margin-left: 0px;
-            margin-top: 0px;
-            margin-bottom: 50px;
 
-            height: 70vh;
+    /* entre la barre du haut et celle du bas */
+    .box_chois {
+        top: 74px;
+        bottom: 71px;
+        left: 0;
+        border: none;
+    }
 
-            position:absolute;
-            top: 70px;
-            bottom: 0px;
-
-            box-sizing: border-box
-        }
-}
-
-
-
-@media (max-width: 440px){
-    .chois_jouer_ou_ai{
-        flex-direction: column;
+    .img_btn {
+        width: min(85vw, 420px);
     }
 }

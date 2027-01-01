@@ -1,7 +1,7 @@
 .sid_bar {
     z-index: 99;
 
-    border-right: white solid 1px;
+    border-right: white solid 2px;
 
     position: fixed;
     left: 0px;

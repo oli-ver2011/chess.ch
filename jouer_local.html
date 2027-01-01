@@ -6,9 +6,12 @@
 
     <link rel="stylesheet" href="main_style/top_bar.css">
     <link rel="stylesheet" href="main_style/main_side_bar.css">
+    <link rel="stylesheet" href="main_style/main_menu.css">
     <link rel="stylesheet" href="main_style/main_resposive.css">
     <link rel="stylesheet" href="jouer_locale_style/chois.css">
     <link rel="stylesheet" href="jouer_locale_style/resposive_chois.css">
+
+    <script src="local_js/local.js" defer></script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,34 +19,36 @@
 
     <link rel="icon" href="image_logos/icon_chess.ch.webp" type="image/webp">
 
+    <script src="jouer_locale_js/chois.js" defer></script>
+
     <title>chess.ch - locale</title>
 </head>
-<body> 
-        <div class="box_chois">
+<body>
 
-            <div class="chois_jouer_ou_ai">
-                <div class="box_btn_jouer_amis">
-                    <img class="img_btn_jouer_amis" src="image_local/bouton_jouer.webp">
-                </div>
+    <div class="box_chois">
 
-                <div class="box_btn_jouer_ia">
-                    <img class="img_btn_jouer_ia" src="image_local/bouton_ai.webp">
-                </div>
-            </div>
+        <!-- etape 1 : ami ou IA -->
+        <div class="chois_jouer_ou_ai">
+            <button class="btn_image" id="bouton_ami">
+                <img id="bouton_ami" class="img_btn" src="image_local/bouton_jouer.webp" alt="Jouer avec un ami">
+            </button>
 
-            <div class="chois_couleur">
-                chois_couleur
-            </div>
-
-            <button class="commencer">Commencer</button>
+            <button class="btn_image" id="bouton_ai">
+                <img id="bouton_ai" class="img_btn" src="image_local/bouton_ai.webp" alt="Jouer contre une IA">
+            </button>
         </div>
 
+        <!-- etape 2 : la couleur -->
+        <div class="chois_couleur">
+            <button class="btn_image" id="bouton_blanc">
+                <img id="bouton_blanch" class="img_btn" src="image_local/bouton_blanch.webp" alt="Jouer les blanches">
+            </button>
 
-
-
-
-
-
+            <button class="btn_image" id="bouton_noir">
+                <img id="bouton_noir" class="img_btn" src="image_local/bouton_noir.webp" alt="Jouer les noires">
+            </button>
+        </div>
+    </div>
 
 
         <!-- logo -->
@@ -72,7 +77,7 @@
 
             <a class="box_sid_bar_probleme">
                 <img class="img_sid_bar_probleme" src="image_main/sid_bar_probleme.webp">
-                <p class="text_sid_bar_probleme">Porblème</p>
+                <p class="text_sid_bar_probleme">Problème</p>
             </a>
 
             <a class="box_sid_bar_analyser">
@@ -81,12 +86,12 @@
             </a>
         </div>
 
-        <di>
+        <div>
             <a class="box_sid_bar_reglage">
                 <img class="img_sid_bar_reglage" src="image_main/sid_bar_personalisation.webp">
                 <p class="text_sid_bar_reglage">Réglage</p>
             </a>
-        </di>   
+        </div>   
 
 
     </div>
