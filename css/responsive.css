@@ -65,9 +65,17 @@
         font-size: 23px;
     }
 
-    .box_bouton_commencer {
-        margin-top: -50px;
+    /* Menu fermé : hauteur nulle, le bouton Commencer est proche */
+    .menu {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s, visibility 0.3s;
     }
+
+    /* Menu ouvert : il pousse le bouton vers le bas */
+    .menu.ouvert { max-height: 500px; }
+
+    .box_bouton_commencer { margin-top: 0; }
 }
 
 /* Petits téléphones */
@@ -90,7 +98,7 @@
 
     /* dvh : tient compte de la barre d'adresse du navigateur */
     .boite_choix      { min-height: calc(100dvh - 133px); }
-    .personnalisation { min-height: 0; padding: 20px 15px 30px; gap: 30px; }
+    .personnalisation { min-height: 0; padding: 20px 15px 30px; gap: 30px; align-self: flex-start; }
 
     /* le bouton pendule ne dépasse jamais de l'écran */
     .bouton_temps { width: min(350px, 90vw); font-size: 26px; }
