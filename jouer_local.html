@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <!-- Informations sur la page (non affichées à l'écran) -->
-    <meta charset="UTF-8"> <!-- permet d'écrire les accents -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> <!-- adapte au téléphone -->
-    <title>chess.ch - local</title>
-    <link rel="icon" href="images/logos/icon_chess.ch.webp" type="image/webp"> <!-- image de l'onglet -->
 
-    <!-- Police d'écriture Nunito (Google Fonts) -->
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+    <title>chess.ch - local</title>
+
+    <link rel="icon" href="images/logos/icon_chess.ch.webp" type="image/webp"> 
+
+
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@200..1000&display=swap" rel="stylesheet">
 
-    <!-- Styles : responsive.css reste en dernier pour avoir la priorité -->
+
     <link rel="stylesheet" href="css/commun.css">
     <link rel="stylesheet" href="css/jouer_local.css">
     <link rel="stylesheet" href="css/responsive.css">
-    <!-- defer : le script démarre quand la page est chargée -->
+
     <script src="js/jouer_local.js" defer></script>
 </head>
 <body>
 
-    <!-- Barre du haut : logo (retour à l'accueil) et réglages (sur mobile) -->
     <header>
         <a class="boite_logo" href="index.html">
             <img class="logo" src="images/logos/logo_chess.ch.webp" alt="chess.ch, retour à l'accueil">
@@ -29,7 +30,6 @@
         </button>
     </header>
 
-    <!-- Menu : à gauche sur ordinateur, en bas sur téléphone -->
     <nav class="barre_laterale">
         <div class="menu_principal">
         <button type="button" class="bouton_menu">
@@ -53,7 +53,6 @@
 
     <main class="boite_choix">
 
-        <!-- Étape 1 : jouer contre un ami ou contre l'IA -->
         <div id="choix_adversaire" class="choix_adversaire">
             <button type="button" class="bouton_image" id="bouton_ami">
                 <img src="images/local/bouton_jouer.webp" alt="Jouer avec un ami">
@@ -63,7 +62,7 @@
             </button>
         </div>
 
-        <!-- Étape 2 : noms et couleurs (cachée au début) -->
+
         <div id="personnalisation" class="personnalisation">
             <div class="chois_couleur">
                 <h1 class="titre_couleur">Choisis ta couleur</h1>
@@ -85,7 +84,7 @@
             <!-- Suite: clocke -->
             <div class="menu_deroulant">
                 <div class="box_bouton_temps">
-                    <button class="bouton_temps" type="button" id="bouton_temps"><img class="img_pendule" src="images/local/chess-clock.webp"><span>Pas de pendule</span><img id ="fleche" src="images/local/moin-arowe.svg"></button>
+                    <button class="bouton_temps" type="button" id="bouton_temps"><img class="img_pendule" src="images/local/chess-clock.webp"><span id="type_de_pendule">Pas de pendule</span><img id ="fleche" src="images/local/moin-arowe.svg"></button>
                 </div>
                 <div id="menu" class="menu">
                     <div>
