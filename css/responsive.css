@@ -178,3 +178,147 @@
 @media (min-width: 765px) and (max-width: 1021px) {
     .personnalisation { align-items: flex-start; align-content: center; }
 }
+/* ===== Visuel mobile et tablette (l'ordinateur ne change pas) ===== */
+@media (max-width: 1021px) {
+    :root {
+        --carte: #2a323e;
+        --bord: #3c4a5b;
+        --vert: #81B64C;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+
+    /* ----- Toutes les cartes ont le même style ----- */
+    .personnalisation { min-height: 0; padding: 20px 10px 30px; }
+    .boite_choix { min-height: calc(100dvh - 133px); }
+
+    .profil, .cadre, .chois_couleur, .menu {
+        background: var(--carte);
+        border: 1px solid var(--bord);
+        border-radius: 16px;
+    }
+
+    /* ----- Accueil ----- */
+    .contenu { gap: 24px; }
+    .bloc    { width: 90%; max-width: 760px; }
+    .profil  { justify-content: flex-start; padding: 20px; }
+    .photo_de_profil { height: clamp(80px, 22vw, 140px); }
+    .nom_utilisateur { font-size: clamp(20px, 5.5vw, 42px); white-space: nowrap; }
+    .elo     { font-size: clamp(16px, 3vw, 24px); color: var(--vert); }
+
+    .choix_jeu { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .bouton_jeu img { width: 100%; max-width: none; height: auto; border-radius: 12px; }
+
+    .cadre { display: flex; justify-content: flex-start; align-items: flex-start;
+             padding: 16px 20px; font-size: 20px; font-weight: 700; }
+
+    /* ----- Jouer en local : deux cartes de même largeur ----- */
+    .personnalisation { align-items: flex-start; align-content: center; gap: 24px; }
+    .chois_couleur, .menu_deroulant { width: min(360px, 92vw); }
+    .chois_couleur { align-items: center; gap: 14px; padding: 4px 20px 24px; }
+    .titre_couleur { font-size: 24px; white-space: nowrap; }
+    .chois_couleur > div:not(.box_switche) { display: flex; align-items: center; gap: 10px; width: 100%; }
+    .chois_couleur label { width: 55px; flex-shrink: 0; white-space: nowrap; }
+
+    #joueur_1, #joueur_2 {
+        flex: 1; min-width: 0; height: 44px; padding: 0 12px;
+        font: inherit; font-size: 16px; color: aliceblue;
+        background: #1d232c; border: 1px solid var(--bord); border-radius: 10px;
+    }
+    #joueur_1:focus, #joueur_2:focus { outline: 2px solid var(--vert); }
+
+    /* ----- Pendule ----- */
+    .menu_deroulant { display: flex; flex-direction: column; gap: 10px; }
+    .bouton_temps {
+        width: 100%; height: 64px; padding: 0 16px;
+        display: flex; align-items: center; justify-content: space-between;
+        font-size: 24px; white-space: nowrap;
+        background: var(--carte); border: 1px solid var(--bord); border-radius: 16px;
+    }
+    .img_pendule { height: 40px; bottom: 0; }
+    #fleche      { height: 24px; padding: 0; bottom: 0; }
+
+    .menu    { padding: 16px; }
+    .menu h3 { margin: 0 0 12px; text-align: left; }   /* « Rapide » reste sur le côté */
+    .mode_rapide { margin-left: 0; }
+    .box_btn { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .btn_temps { min-height: 44px; white-space: nowrap; }
+    .box_2   { margin-top: 10px; display: grid; }
+    .the_time { margin-top: 16px; }
+    .perso_time { margin: 0; accent-color: var(--vert); }
+    .box_switche { bottom: 0; }
+
+    /* le survol ne reste pas bloqué après un appui */
+    @media (hover: none) {
+        .bouton_jeu:hover img, .btn_switche:hover, .bouton_image:hover,
+        .bouton_temps:hover, .btn_temps:hover { transform: none; }
+    }
+}
+
+/* ===== Même design sur ordinateur ===== */
+@media (min-width: 1022px) {
+    :root {
+        --carte: #2a323e;
+        --bord: #3c4a5b;
+        --vert: #81B64C;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+
+    /* ----- Toutes les cartes ont le même style ----- */
+    .profil, .cadre, .chois_couleur, .menu {
+        background: var(--carte);
+        border: 1px solid var(--bord);
+        border-radius: 16px;
+    }
+
+    /* ----- Accueil ----- */
+    .contenu { gap: 24px; }
+    .bloc    { width: 90%; max-width: 760px; }
+    .profil  { justify-content: flex-start; padding: 20px; }
+    .photo_de_profil { height: clamp(80px, 22vw, 140px); }
+    .nom_utilisateur { font-size: clamp(20px, 5.5vw, 42px); white-space: nowrap; }
+    .elo     { font-size: clamp(16px, 3vw, 24px); color: var(--vert); }
+
+    .choix_jeu { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .bouton_jeu img { width: 100%; max-width: none; height: auto; border-radius: 12px; }
+
+    .cadre { display: flex; justify-content: flex-start; align-items: flex-start;
+             padding: 16px 20px; font-size: 20px; font-weight: 700; }
+
+    /* ----- Jouer en local : deux cartes de même largeur ----- */
+    .personnalisation { align-items: flex-start; align-content: center; gap: 24px; }
+    .chois_couleur, .menu_deroulant { width: min(360px, 92vw); }
+    .chois_couleur { align-items: center; gap: 14px; padding: 4px 20px 24px; }
+    .titre_couleur { font-size: 24px; white-space: nowrap; }
+    .chois_couleur > div:not(.box_switche) { display: flex; align-items: center; gap: 10px; width: 100%; }
+    .chois_couleur label { width: 55px; flex-shrink: 0; white-space: nowrap; }
+
+    #joueur_1, #joueur_2 {
+        flex: 1; min-width: 0; height: 44px; padding: 0 12px;
+        font: inherit; font-size: 16px; color: aliceblue;
+        background: #1d232c; border: 1px solid var(--bord); border-radius: 10px;
+    }
+    #joueur_1:focus, #joueur_2:focus { outline: 2px solid var(--vert); }
+
+    /* ----- Pendule ----- */
+    .menu_deroulant { display: flex; flex-direction: column; gap: 10px; }
+    .bouton_temps {
+        width: 100%; height: 64px; padding: 0 16px;
+        display: flex; align-items: center; justify-content: space-between;
+        font-size: 24px; white-space: nowrap;
+        background: var(--carte); border: 1px solid var(--bord); border-radius: 16px;
+    }
+    .img_pendule { height: 40px; bottom: 0; }
+    #fleche      { height: 24px; padding: 0; bottom: 0; }
+
+    .menu    { padding: 16px; }
+    .menu h3 { margin: 0 0 12px; text-align: left; }   /* « Rapide » reste sur le côté */
+    .mode_rapide { margin-left: 0; }
+    .box_btn { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .btn_temps { min-height: 44px; white-space: nowrap; }
+    .box_2   { margin-top: 10px; display: grid; }
+    .the_time { margin-top: 16px; }
+    .perso_time { margin: 0; accent-color: var(--vert); }
+
+    .bloc { max-width: 860px; }
+    .bouton_jeu:hover img { transform: scale(1.04); }
+}
