@@ -37,7 +37,7 @@
 .bouton_jeu img {
     display: block;
     height: 150px;
-    border-radius: 15px;
+    border-radius: 10px;
     transition: transform 0.2s; /* animation douce */
 }
 

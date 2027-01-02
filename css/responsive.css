@@ -53,8 +53,17 @@
     .bloc             { width: 90%; }
     .photo_de_profil  { height: 150px; }
     .nom_utilisateur  { font-size: 45px; }
-    .bouton_jeu img   { height: auto; width: 26vw; max-width: 160px; }
+    .bouton_jeu img   { height: auto; width: 26vw; max-width: 160px; border-radius: 5px; }
     .bouton_image img { width: min(85vw, 420px); }
+
+    .box_switche {
+        position: relative;
+        bottom: -12px;
+    }
+
+    .titre_couleur {
+        font-size: 23px;
+    }
 }
 
 /* Petits téléphones */

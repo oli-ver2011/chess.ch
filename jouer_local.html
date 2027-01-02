@@ -66,7 +66,7 @@
         <!-- Étape 2 : noms et couleurs (cachée au début) -->
         <div id="personnalisation" class="personnalisation">
             <div class="chois_couleur">
-                <h1>Choisis ta couleur</h1>
+                <h1 class="titre_couleur">Choisis ta couleur</h1>
                 <div>
                     <label for="joueur_1">Blanc :</label>
                     <input id="joueur_1" type="text" placeholder="Joueur 1">
@@ -84,9 +84,30 @@
 
             <!-- Suite: clocke -->
             <div class="menu_deroulant">
+                <div class="box_bouton_temps">
+                    <button class="bouton_temps" type="button" id="bouton_temps"><img class="img_pendule" src="images/local/chess-clock.webp"><span>Pas de pendule</span><img id ="fleche" src="images/local/moin-arowe.svg"></button>
+                </div>
+                <div id="menu" class="menu">
+                    <div>
+                        <h3><img class="mode_rapide" src="images/local/rapide mode.svg">Rapide</h3>
+                    </div>
+                    <div class="box_btn">
+                        <button class="btn_temps" type="button" value="10">10 min</button>
+                        <button class="btn_temps" type="button" value="15">15 min</button>
+                        <button class="btn_temps" type="button" value="30">30 min</button>
+                    </div>
+
+                    <div class="box_2">
+                        <button id="pas_de_pendule" class="btn_temps" type="button" value="0">Pas de pendule</button>
+                    </div>
+
+                    <div class="box_3">
+                        <p class="the_time">Temps : <span id="the_time">10</span> Min</p>
+                        <input id="perso_time" class="perso_time" type="range" min="1" max="120" step="1" value="10">
+                    </div>
+                </div>
             </div>
 
-            
 
 
         </div>
