@@ -75,3 +75,106 @@
     .choix_jeu        { gap: 10px; }
     .personnalisation { padding: 10px 15px 30px; }
 }
+
+/* ----- Tablettes et téléphones : réglages en plus ----- */
+@media (max-width: 1021px) {
+    /* évite l'encoche quand le téléphone est tourné */
+    body {
+        padding-left: env(safe-area-inset-left);
+        padding-right: env(safe-area-inset-right);
+    }
+
+    /* dvh : tient compte de la barre d'adresse du navigateur */
+    .boite_choix      { min-height: calc(100dvh - 133px); }
+    .personnalisation { min-height: 0; padding: 20px 15px 30px; gap: 30px; }
+
+    /* le bouton pendule ne dépasse jamais de l'écran */
+    .bouton_temps { width: min(350px, 90vw); font-size: 26px; }
+
+    /* boutons plus faciles à toucher */
+    .btn_temps { min-height: 44px; padding: 8px 14px; }
+    .box_btn   { gap: 8px; }
+    #bouton_changer { min-width: 44px; min-height: 44px; }
+    .perso_time     { height: 44px; }
+
+    /* 16px minimum : sinon l'iPhone zoome quand on écrit */
+    #joueur_1,
+    #joueur_2 { font-size: 16px; min-height: 32px; }
+}
+
+/* ----- Tablettes : images de jeu plus grandes ----- */
+@media (min-width: 600px) and (max-width: 1021px) {
+    .bouton_jeu img { max-width: 220px; }
+}
+
+/* ----- Petits téléphones ----- */
+@media (max-width: 480px) {
+    .chois_couleur    { padding: 5px 20px 25px; }
+    .personnalisation { padding: 15px 10px 30px; }
+}
+
+/* ----- Téléphone tourné (écran peu haut) : barres plus petites ----- */
+@media (max-width: 1021px) and (max-height: 500px) {
+    body {
+        padding-top: calc(50px + env(safe-area-inset-top));
+        padding-bottom: calc(51px + env(safe-area-inset-bottom));
+    }
+    .boite_logo        { height: 48px; }
+    .logo              { height: 36px; margin-top: 6px; }
+    .reglage_mobile    { top: calc(6px + env(safe-area-inset-top)); }
+    .reglage_mobile img{ height: 36px; }
+    .barre_laterale    { height: 50px; }
+    .bouton_menu img   { height: 48px; }
+    .boite_choix       { min-height: calc(100dvh - 101px); }
+    .bouton_image img  { width: 300px; }
+    .contenu           { gap: 25px; }
+}
+
+/* ----- Écrans tactiles : pas d'effet « survol » qui reste bloqué ----- */
+@media (hover: none) {
+    .bouton_jeu:hover img,
+    .btn_switche:hover,
+    .bouton_image:hover,
+    .bouton_temps:hover,
+    .btn_temps:hover { transform: none; }
+
+    .bouton_menu:hover,
+    .logo:hover { background-color: transparent; }
+
+    /* le retour visuel reste au moment du toucher */
+    .bouton_jeu:active img,
+    .btn_switche:active,
+    .bouton_image:active,
+    .bouton_temps:active,
+    .btn_temps:active { transform: scale(0.96); }
+}
+
+/* ----- Centrage et textes sur une seule ligne ----- */
+@media (max-width: 1021px) {
+    .profil { justify-content: center; gap: clamp(15px, 5vw, 50px); }
+    .nom_utilisateur { font-size: clamp(20px, 6.5vw, 45px); white-space: nowrap; }
+    .photo_de_profil { height: clamp(90px, 26vw, 150px); }
+
+    .cadre { display: flex; justify-content: center; align-items: center; }
+
+    .chois_couleur { align-items: center; width: min(340px, 90vw); box-sizing: border-box; padding: 5px 15px 25px; }
+    .titre_couleur { white-space: nowrap; }
+
+    /* les lignes Blanc et Noir sont alignées */
+    .chois_couleur > div:not(.box_switche) { display: flex; align-items: center; gap: 8px; width: 100%; }
+    .chois_couleur label { width: 55px; flex-shrink: 0; white-space: nowrap; }
+    .label_noir { padding-right: 0; }
+    #joueur_1, #joueur_2 { flex: 1; min-width: 0; }
+    .box_switche { bottom: 0; }
+
+    .menu_deroulant { width: min(350px, 90vw); }
+    .bouton_temps { width: 100%; white-space: nowrap; }
+    .menu h3 { text-align: center; }
+    .box_btn { justify-content: center; }
+    .btn_temps { white-space: nowrap; }
+}
+
+/* ----- Tablette : les deux colonnes commencent à la même hauteur ----- */
+@media (min-width: 765px) and (max-width: 1021px) {
+    .personnalisation { align-items: flex-start; align-content: center; }
+}
