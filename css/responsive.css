@@ -177,3 +177,14 @@
 @media (min-width: 765px) and (max-width: 1021px) {
     .personnalisation { align-items: flex-start; align-content: center; }
 }
+/* ----- Les 3 boutons de jeu restent toujours sur une seule ligne ----- */
+.choix_jeu  { flex-wrap: nowrap; justify-content: center; gap: clamp(8px, 2vw, 25px); }
+.bouton_jeu { flex: 1; min-width: 0; max-width: 220px; }
+.bouton_jeu img { width: 100%; max-width: 100%; height: auto; }
+
+/* ----- Ordinateur (fenêtre étroite) : le nom reste sur une ligne ----- */
+@media (min-width: 1022px) and (max-width: 1300px) {
+    .profil          { gap: 25px; }
+    .photo_de_profil { height: 130px; }
+    .nom_utilisateur { font-size: 3vw; white-space: nowrap; }
+}
