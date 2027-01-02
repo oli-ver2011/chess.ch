@@ -179,3 +179,27 @@
     display: flex;
     justify-content: flex-start;
 }
+
+.menu_deroulant {
+    display: flex;
+    flex-direction: column;
+}
+
+.box_bouton_commencer {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: -150px;
+}
+
+.box_bouton_commencer button {
+    width: 200px;
+    padding: 15px;
+    background: #81B64C;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.3rem;
+    font-weight: 800;
+    cursor: pointer;
+}

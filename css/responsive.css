@@ -64,6 +64,10 @@
     .titre_couleur {
         font-size: 23px;
     }
+
+    .box_bouton_commencer {
+        margin-top: -50px;
+    }
 }
 
 /* Petits téléphones */
